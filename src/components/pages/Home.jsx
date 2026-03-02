@@ -5,7 +5,7 @@ function Home() {
   return (
     <div className="min-h-screen bg-gray-50 font-sans">
 
-      {/* ================= HERO SECTION ================= */}
+   
       <main className="max-w-7xl mx-auto px-6 lg:px-8 pt-24 pb-20 text-center">
         <div className="space-y-8">
 
@@ -16,7 +16,7 @@ function Home() {
           <p className="text-lg md:text-xl text-gray-600 max-w-2xl mx-auto leading-relaxed">
             I build fast, responsive and modern web applications using 
             <span className="font-semibold text-gray-800"> React</span> & 
-            <span className="font-semibold text-gray-800"> Tailwind CSS</span>.
+           
           </p>
 
           <div className="flex flex-col sm:flex-row justify-center gap-4 pt-6">

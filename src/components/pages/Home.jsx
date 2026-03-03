@@ -16,7 +16,7 @@ function Home() {
           <p className="text-lg md:text-xl text-gray-600 max-w-2xl mx-auto leading-relaxed">
             I build fast, responsive and modern web applications using 
             <span className="font-semibold text-gray-800"> React</span> & 
-           
+           <span className="font-semibold text-gray-800"> Tailwind CSS</span> 
           </p>
 
           <div className="flex flex-col sm:flex-row justify-center gap-4 pt-6">

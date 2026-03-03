@@ -16,21 +16,11 @@ function Navbar () {
 >
   Home
 </NavLink>
-           
-                            <NavLink
-  to="/about"
-  className={({ isActive }) =>
-    isActive
-      ? "text-blue-700 font-bold border-b-2 border-blue-600"
-      : "hover:text-blue-500"
-  }
->
-  About
-</NavLink>
-
  
                </div>
-                <button className="bg-blue-600 text-white px-5 py-2 rounded-full hover:bg-blue-700 transition">Contact</button>
+                <button className="bg-blue-600 text-white px-5 py-2 rounded-full hover:bg-blue-700 transition">
+                  <a href="mailto:abutalha123@gmail.com">Contact Me</a>
+                  </button>
             </nav>
       </div>
     )
